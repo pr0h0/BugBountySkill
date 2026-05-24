@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQLi Hunting"
+  short_description: "Find SQL injection candidates safely"
+  default_prompt: "Hunt for SQL injection on this authorized target"

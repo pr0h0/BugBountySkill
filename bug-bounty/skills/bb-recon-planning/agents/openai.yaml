@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Recon Planning"
+  short_description: "Plan passive-first recon safely"
+  default_prompt: "Use $bb-recon-planning to create a scoped recon plan."

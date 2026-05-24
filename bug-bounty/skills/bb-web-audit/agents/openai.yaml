@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Web Audit"
+  short_description: "Guide manual web app testing"
+  default_prompt: "Use $bb-web-audit to audit this authorized web app."

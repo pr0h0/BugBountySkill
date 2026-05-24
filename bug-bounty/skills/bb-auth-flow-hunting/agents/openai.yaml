@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auth Flow Hunting"
+  short_description: "Test account and session flows"
+  default_prompt: "Hunt for auth flow bugs on this authorized target"

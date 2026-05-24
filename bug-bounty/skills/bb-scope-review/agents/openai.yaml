@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Scope Review"
+  short_description: "Extract rules and allowed assets"
+  default_prompt: "Use $bb-scope-review to parse this program scope and rules."

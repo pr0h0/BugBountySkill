@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Whitebox Audit"
+  short_description: "Trace source code security risks"
+  default_prompt: "Use $bb-whitebox-audit to review this codebase for authorized testing."

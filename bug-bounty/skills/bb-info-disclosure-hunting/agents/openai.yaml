@@ -1,0 +1,4 @@
+interface:
+  display_name: "Info Disclosure Hunting"
+  short_description: "Find sensitive data exposure safely"
+  default_prompt: "Hunt for information disclosure bugs"

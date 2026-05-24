@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Bounty Orchestrator"
+  short_description: "Route authorized bug bounty work"
+  default_prompt: "Use $bug-bounty-orchestrator to plan my authorized bug bounty workflow."

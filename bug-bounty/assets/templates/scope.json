@@ -1,0 +1,13 @@
+{
+  "program": "",
+  "scope_source": "",
+  "checked_at": "",
+  "included": [],
+  "excluded": [],
+  "rate_limits": "",
+  "testing_restrictions": [],
+  "disclosure_requirements": [],
+  "assumptions": [
+    "Treat ambiguous assets as out of scope until confirmed."
+  ]
+}

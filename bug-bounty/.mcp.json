@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "playwright-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.75",
+        "--config",
+        "./mcp/playwright-local.json"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@1.0.1",
+        "--no-usage-statistics",
+        "--redactNetworkHeaders"
+      ]
+    }
+  }
+}

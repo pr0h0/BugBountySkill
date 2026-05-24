@@ -1,0 +1,12 @@
+# Python/runtime cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local generated engagement workspaces and cloned targets
+bug-bounty-test-runs/
+
+# Local/editor noise
+.DS_Store
+*.log
+*.tmp

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB API Audit"
+  short_description: "Review REST GraphQL and API specs"
+  default_prompt: "Use $bb-api-audit to review these API endpoints."

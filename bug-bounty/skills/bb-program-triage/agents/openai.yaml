@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Program Triage"
+  short_description: "Choose promising bug bounty targets"
+  default_prompt: "Use $bb-program-triage to compare authorized bug bounty programs."

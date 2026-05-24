@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSRF Hunting"
+  short_description: "Test server-side URL fetchers safely"
+  default_prompt: "Hunt for SSRF on this authorized target"

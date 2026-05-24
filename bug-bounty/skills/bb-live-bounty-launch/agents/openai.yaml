@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Live Bounty Launch"
+  short_description: "Safely launch live bounty research"
+  default_prompt: "Use $bb-live-bounty-launch to safely start from a bounty domain."

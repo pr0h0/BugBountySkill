@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Browser Assisted Testing"
+  short_description: "Use browsers for scoped validation"
+  default_prompt: "Use $bb-browser-assisted-testing to validate this authorized finding in a browser."

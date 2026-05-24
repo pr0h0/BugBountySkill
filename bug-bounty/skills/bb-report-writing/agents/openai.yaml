@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Report Writing"
+  short_description: "Draft clear bug bounty reports"
+  default_prompt: "Use $bb-report-writing to draft a bug bounty report."

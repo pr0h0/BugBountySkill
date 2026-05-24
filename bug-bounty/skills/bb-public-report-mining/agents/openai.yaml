@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Public Report Mining"
+  short_description: "Mine disclosed report metadata"
+  default_prompt: "Use $bb-public-report-mining to analyze public bug bounty report patterns."

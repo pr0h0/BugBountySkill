@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Local Docker Lab"
+  short_description: "Run targets locally for testing"
+  default_prompt: "Use $bb-local-docker-lab to run this service locally for validation."

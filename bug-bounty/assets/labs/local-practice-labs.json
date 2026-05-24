@@ -1,0 +1,88 @@
+{
+  "schema": "bug-bounty-local-practice-labs-v1",
+  "safety": {
+    "network": "Bind to 127.0.0.1 when possible. Do not expose labs to the public internet.",
+    "data": "Use disposable containers, databases, users, and test data.",
+    "scope": "These labs are for practice and local validation only, not targets for public bug bounty submissions unless a program explicitly defines them as in scope."
+  },
+  "labs": [
+    {
+      "id": "juice-shop",
+      "name": "OWASP Juice Shop",
+      "category_focus": ["xss-client-injection", "access-control", "authentication", "business-logic", "file-upload-parser"],
+      "docker": {
+        "image": "bkimminich/juice-shop",
+        "command": "docker run --rm -p 127.0.0.1:3000:3000 bkimminich/juice-shop",
+        "url": "http://127.0.0.1:3000"
+      },
+      "practice_workflow": [
+        "Map login, basket, product review, upload, and admin surfaces.",
+        "Use two local accounts for role/object comparisons where supported.",
+        "Capture baseline vs attack evidence in the report template.",
+        "Use browser-assisted testing only against the localhost URL."
+      ]
+    },
+    {
+      "id": "crapi",
+      "name": "OWASP crAPI",
+      "category_focus": ["api-and-graphql", "access-control", "authentication", "business-logic", "information-disclosure"],
+      "docker": {
+        "image": "owasp/crapi",
+        "command": "git clone https://github.com/OWASP/crAPI.git && cd crAPI/deploy/docker && docker compose pull && docker compose up -d; verify exposed ports are bound to 127.0.0.1 or firewall them before browser testing.",
+        "url": "http://127.0.0.1:8888"
+      },
+      "practice_workflow": [
+        "Build an endpoint matrix by object, role, tenant, and side effect.",
+        "Compare list/detail/update/delete/export behavior across two local users.",
+        "Practice report search with --method api-and-graphql and --category access-control.",
+        "Validate issues locally before thinking about any live target analogue."
+      ]
+    },
+    {
+      "id": "webgoat",
+      "name": "OWASP WebGoat",
+      "category_focus": ["authentication", "access-control", "xss-client-injection", "ssrf-url-fetch", "injection-server-side"],
+      "docker": {
+        "image": "webgoat/webgoat",
+        "command": "docker run --rm -p 127.0.0.1:8080:8080 -p 127.0.0.1:9090:9090 webgoat/webgoat",
+        "url": "http://127.0.0.1:8080/WebGoat"
+      },
+      "practice_workflow": [
+        "Use lessons as controlled examples, not as payload sources for live targets.",
+        "Record violated boundary and baseline behavior for each completed exercise.",
+        "Use browser-assisted testing against localhost for DOM/console evidence."
+      ]
+    },
+    {
+      "id": "dvwa",
+      "name": "Damn Vulnerable Web Application",
+      "category_focus": ["xss-client-injection", "injection-server-side", "csrf-clickjacking", "file-upload-parser"],
+      "docker": {
+        "image": "vulnerables/web-dvwa",
+        "command": "docker run --rm -p 127.0.0.1:8081:80 vulnerables/web-dvwa",
+        "url": "http://127.0.0.1:8081"
+      },
+      "practice_workflow": [
+        "Keep security level and credentials in the evidence log.",
+        "Practice minimum-proof evidence without noisy scanning.",
+        "Use report-writing workflow to separate observed facts from assumptions."
+      ]
+    },
+    {
+      "id": "custom-local-repo",
+      "name": "User-provided local Docker repo",
+      "category_focus": ["whitebox-source-to-sink", "local-reproduction", "browser-assisted-validation"],
+      "docker": {
+        "image": null,
+        "command": "python3 bug-bounty/scripts/docker_project_probe.py <repo>",
+        "url": "http://127.0.0.1:<port>"
+      },
+      "practice_workflow": [
+        "Probe Docker/Compose/devcontainer signals.",
+        "Bind services to localhost and use disposable dependencies.",
+        "Trace source-to-sink candidates before live testing.",
+        "Use Playwright local browser mode for localhost proof."
+      ]
+    }
+  ]
+}

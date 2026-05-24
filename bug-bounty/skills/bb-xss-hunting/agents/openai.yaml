@@ -1,0 +1,4 @@
+interface:
+  display_name: "XSS Hunting"
+  short_description: "Find and validate XSS safely"
+  default_prompt: "Hunt for XSS on this authorized target"

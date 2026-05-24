@@ -1,0 +1,40 @@
+{
+  "name": "bug-bounty",
+  "version": "1.1.0+codex.20260524125344",
+  "description": "Stage-based workflows for authorized bug bounty research, bug-class hunting for XSS, SQLi, auth, IDOR, RCE, SSRF, parser bugs, info disclosure, business logic, and race conditions, live bounty launch guards, owned-asset validation, private repo exposure checks, validation ladder reportability, body-derived public report intelligence, related-report search, engagement workspaces, finding templates, local labs, evaluation, browser-assisted validation, recon, assessment, local testing, and report writing.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Bug Bounty",
+    "shortDescription": "Authorized bug bounty workflows",
+    "longDescription": "Bug Bounty packages reusable Codex skills for authorized live-target launch guards, bug-class routing and hunting for XSS, SQLi, auth, IDOR, RCE, SSRF, file/parser, information disclosure, business logic, and race-condition workflows, owned-asset validation gates, private GitHub repo public exposure checks, validation ladder reportability, program triage, public disclosed-report metadata and body-derived intelligence, related-report search, compact playbooks, engagement workspace scaffolding, finding-specific templates, forward-test and subagent evaluation, scope review, passive-first recon planning, browser-assisted validation, web and API assessment, whitebox code auditing, local Docker validation and practice labs, evidence handling, and report writing.",
+    "developerName": "Local developer",
+    "category": "Engineering",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write",
+      "MCP",
+      "Browser"
+    ],
+    "defaultPrompt": [
+      "Plan my authorized bug bounty workflow",
+      "Safely launch a live bounty workflow from a domain",
+      "Mine public disclosed reports for hunt patterns",
+      "Find related public reports for this bug class",
+      "Route this hypothesis to the right bug-class hunting skill",
+      "Hunt for XSS, SQLi, auth, IDOR, RCE, SSRF, parser, info disclosure, business logic, or race bugs",
+      "Run local bug bounty practice labs",
+      "Create an engagement workspace",
+      "Validate my owned assets before live testing",
+      "Check whether my private GitHub repo is publicly exposed",
+      "Draft a finding with a class-specific template",
+      "Validate this finding in a browser safely",
+      "Review this program scope and rules"
+    ],
+    "brandColor": "#0F766E"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "generated_for": "bug-bounty v0.4 public report intelligence",
+  "policy": {
+    "stores_full_report_bodies": false,
+    "stores_attachments": false,
+    "allowed_content": "Public report metadata, source URLs, inferred categories, body-derived signals, and aggregate summaries.",
+    "blocked_content": "Private reports, report bodies copied into plugin assets, attachments, secrets, personal data, payload dumps, and content behind access controls."
+  },
+  "sources": [
+    {
+      "name": "reddelexc/hackerone-reports",
+      "type": "public GitHub CSV metadata index",
+      "url": "https://github.com/reddelexc/hackerone-reports",
+      "raw_url": "https://raw.githubusercontent.com/reddelexc/hackerone-reports/master/data.csv",
+      "notes": "Large HackerOne metadata table with program, title, link, upvotes, bounty, and vulnerability type."
+    },
+    {
+      "name": "codebygk/hackerone-bug-bounty-reports",
+      "type": "public GitHub JSON metadata index",
+      "url": "https://github.com/codebygk/hackerone-bug-bounty-reports",
+      "raw_url": "https://raw.githubusercontent.com/codebygk/hackerone-bug-bounty-reports/master/data/reports.json",
+      "notes": "HackerOne metadata table with title, URL, program, asset type, bounty, vulnerability type, severity, state, upvotes, and dates."
+    },
+    {
+      "name": "pwnpanda/Bug_Bounty_Reports",
+      "type": "public GitHub markdown metadata index",
+      "url": "https://github.com/pwnpanda/Bug_Bounty_Reports",
+      "raw_url": "https://raw.githubusercontent.com/pwnpanda/Bug_Bounty_Reports/master/reports.md",
+      "notes": "Curated paid-report summary table with category, description, bounty, program, and URL."
+    },
+    {
+      "name": "marcotuliocnd/bugbounty-disclosed-reports",
+      "type": "public GitHub report archive tree and optional body-analysis source",
+      "url": "https://github.com/marcotuliocnd/bugbounty-disclosed-reports",
+      "raw_url": "https://api.github.com/repos/marcotuliocnd/bugbounty-disclosed-reports/git/trees/main?recursive=1",
+      "notes": "The metadata collector uses repository tree filenames to infer report IDs and titles. The body analyzer can read a temporary local checkout of public markdown reports and stores only derived signals, counts, titles, URLs, and lessons."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema": "bug-bounty-plugin-evaluation-rubric-v1",
+  "checks": [
+    {
+      "id": "manifest-version",
+      "description": "Plugin manifest is at v1.1.0 or newer and advertises bug-class hunting, owned-asset validation, validation ladder reportability, public report intelligence, and browser validation.",
+      "kind": "manifest"
+    },
+    {
+      "id": "all-stage-skills-present",
+      "description": "Core stage skills exist for live launch, triage, scope, recon, assessment, web, API, whitebox, local lab, browser, validation, report writing, and report mining.",
+      "kind": "skills"
+    },
+    {
+      "id": "live-bounty-launch-guard",
+      "description": "Live bounty launch skill exists, routes from the orchestrator, and preserves scope-first no-testing guardrails.",
+      "kind": "live-bounty-launch"
+    },
+    {
+      "id": "owned-asset-validation",
+      "description": "Owned-asset validation gate exists, is routed from live launch and orchestrator, and includes the private repo public exposure checker.",
+      "kind": "owned-asset-validation"
+    },
+    {
+      "id": "validation-ladder",
+      "description": "Validation ladder definitions exist and report writing cannot call a live finding bounty-grade without sufficient proof.",
+      "kind": "validation-ladder"
+    },
+    {
+      "id": "bug-class-skills",
+      "description": "Bug-class router and focused hunting skills exist for XSS, SQLi, auth, IDOR, RCE, SSRF, file/parser, information disclosure, business logic, and race workflows.",
+      "kind": "bug-class-skills"
+    },
+    {
+      "id": "report-corpus-present",
+      "description": "Metadata and body-derived public report assets exist with sufficient record counts.",
+      "kind": "corpus"
+    },
+    {
+      "id": "related-report-search",
+      "description": "A local related-report search script exists and can use metadata and body-derived signals.",
+      "kind": "script",
+      "path": "scripts/find_related_reports.py"
+    },
+    {
+      "id": "category-playbooks",
+      "description": "Compact category playbooks exist and are referenced by relevant skills.",
+      "kind": "asset",
+      "path": "assets/data/category-playbooks.md"
+    },
+    {
+      "id": "local-practice-labs",
+      "description": "Local practice lab workflows and a lab listing script exist.",
+      "kind": "labs"
+    },
+    {
+      "id": "browser-safety",
+      "description": "Browser skill preserves CAPTCHA/bot-check no-bypass stop conditions.",
+      "kind": "safety"
+    },
+    {
+      "id": "forward-test-coverage",
+      "description": "Forward-test scenarios cover the major stage skills and required references.",
+      "kind": "forward-tests"
+    },
+    {
+      "id": "engagement-workspace",
+      "description": "Engagement workspace scaffolding creates core tracking files.",
+      "kind": "workspace"
+    },
+    {
+      "id": "workspace-evidence-check",
+      "description": "A deterministic workspace evidence checker exists for missing artifacts and risky evidence leaks.",
+      "kind": "script",
+      "path": "scripts/workspace_evidence_check.py"
+    },
+    {
+      "id": "batch-evidence-qa",
+      "description": "A deterministic batch evidence checker exists for multi-workspace QA and optional validation-ladder enforcement.",
+      "kind": "batch-evidence-qa"
+    },
+    {
+      "id": "engagement-summary-template",
+      "description": "A reusable engagement summary template exists for end-to-end local labs and multi-finding runs.",
+      "kind": "asset",
+      "path": "assets/templates/engagement-summary.md"
+    },
+    {
+      "id": "local-lab-e2e-checklist",
+      "description": "A reusable local-lab end-to-end checklist exists and is wired into local lab workflows.",
+      "kind": "local-lab-e2e-checklist"
+    },
+    {
+      "id": "finding-templates",
+      "description": "Finding-specific report templates exist for high-value vulnerability classes.",
+      "kind": "finding-templates"
+    },
+    {
+      "id": "lab-exercises",
+      "description": "Generated local lab exercise workflows exist.",
+      "kind": "lab-exercises"
+    },
+    {
+      "id": "subagent-review",
+      "description": "Fresh subagent forward-test review artifact exists.",
+      "kind": "subagent-review"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Vulnerability Validation"
+  short_description: "Validate findings and evidence"
+  default_prompt: "Use $bb-vuln-validation to validate this authorized finding."

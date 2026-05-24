@@ -1,0 +1,4 @@
+interface:
+  display_name: "Access Control IDOR Hunting"
+  short_description: "Test object and role boundaries"
+  default_prompt: "Hunt for IDOR and access control bugs"

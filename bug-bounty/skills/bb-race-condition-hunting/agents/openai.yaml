@@ -1,0 +1,4 @@
+interface:
+  display_name: "Race Condition Hunting"
+  short_description: "Test bounded state consistency issues"
+  default_prompt: "Hunt for race condition bugs safely"

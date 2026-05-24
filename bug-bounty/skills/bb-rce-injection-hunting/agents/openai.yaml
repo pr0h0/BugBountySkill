@@ -1,0 +1,4 @@
+interface:
+  display_name: "RCE Injection Hunting"
+  short_description: "Trace injection to dangerous sinks"
+  default_prompt: "Hunt for RCE and command injection safely"

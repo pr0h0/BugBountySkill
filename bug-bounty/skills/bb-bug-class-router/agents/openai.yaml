@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Class Router"
+  short_description: "Choose the right bug-class workflow"
+  default_prompt: "Route this bug bounty hypothesis to the right bug-class skill"

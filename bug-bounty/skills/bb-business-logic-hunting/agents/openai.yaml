@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Logic Hunting"
+  short_description: "Model and test workflow invariants"
+  default_prompt: "Hunt for business logic bugs"

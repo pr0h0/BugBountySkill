@@ -1,0 +1,4 @@
+interface:
+  display_name: "BB Initial Assessment"
+  short_description: "Prioritize application attack surface"
+  default_prompt: "Use $bb-initial-assessment to prioritize this app surface."

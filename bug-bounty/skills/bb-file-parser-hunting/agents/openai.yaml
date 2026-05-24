@@ -1,0 +1,4 @@
+interface:
+  display_name: "File Parser Hunting"
+  short_description: "Test upload import parser boundaries"
+  default_prompt: "Hunt for file upload and parser bugs"

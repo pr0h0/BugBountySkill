@@ -1,0 +1,4 @@
+interface:
+  display_name: "Owned Asset Validation"
+  short_description: "Gate live validation to owned assets"
+  default_prompt: "Validate my owned bug bounty assets before live testing"
