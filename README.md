@@ -43,19 +43,75 @@ The personal marketplace flow expects this plugin to be available at `~/plugins/
 ```bash
 mkdir -p ~/plugins ~/.agents/plugins
 ln -s /home/pr0h0/Projects/BugBountySkill/bug-bounty ~/plugins/bug-bounty
+python3 - <<'PY'
+import json
+from pathlib import Path
+
+path = Path.home() / ".agents" / "plugins" / "marketplace.json"
+entry = {
+    "name": "bug-bounty",
+    "source": {"source": "local", "path": "./plugins/bug-bounty"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Engineering",
+}
+if path.exists():
+    payload = json.loads(path.read_text())
+else:
+    payload = {"name": "personal", "interface": {"displayName": "Personal"}, "plugins": []}
+plugins = payload.setdefault("plugins", [])
+for index, plugin in enumerate(plugins):
+    if isinstance(plugin, dict) and plugin.get("name") == "bug-bounty":
+        plugins[index] = entry
+        break
+else:
+    plugins.append(entry)
+path.write_text(json.dumps(payload, indent=2) + "\n")
+PY
 codex plugin add bug-bounty@personal
 ```
 
-If the symlink already exists, verify it points at this repository:
+If the symlink already exists, verify it points at this repository before installing:
 
 ```bash
 ls -la ~/plugins/bug-bounty
 ```
 
-The personal marketplace file should exist at:
+The personal marketplace file must exist at:
 
 ```text
 ~/.agents/plugins/marketplace.json
+```
+
+If `codex` is not available on PATH in the shell, install globally by ensuring the same two files
+Codex reads at startup:
+
+```toml
+# ~/.codex/config.toml
+[plugins."bug-bounty@personal"]
+enabled = true
+```
+
+```json
+{
+  "name": "personal",
+  "interface": {
+    "displayName": "Personal"
+  },
+  "plugins": [
+    {
+      "name": "bug-bounty",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bug-bounty"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Engineering"
+    }
+  ]
+}
 ```
 
 ## Reinstall After Changes
@@ -228,4 +284,3 @@ Do not commit:
 - local `/tmp` outputs
 - installed Codex cache directories under `~/.codex/plugins/cache/`
 - personal marketplace state under `~/.agents/plugins/marketplace.json`
-
